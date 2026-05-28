@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Exercise 48: Show Double</h1>
+
+    <form action="/ex48" method="post">
+        <input type="number" name="x" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    {% if result is not none %}
+        <h3>Double Result: {{ result }}</h3>
+    {% endif %}
+</body>
+</html>
